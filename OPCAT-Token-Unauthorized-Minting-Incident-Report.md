@@ -23,7 +23,7 @@ We are committed to transparency and will share the full details of the incident
 - April 17, 2025: CAT Protocol version 2 source code was upgraded, and the audit by SlowMist was completed.
 
 ## Root Cause Analysis
-•	Vulnerability:
+- Vulnerability:
 The contract contained a bug that allowed unauthorized token creation when transferring CAT20 tokens.
 In essence, the `transferGuard` was susceptible to a `sliding window attack`. The guard state maintained an array of token amounts, which were verified against a hash value. However, the hash value was calculated by concatenating all the amount bytes, which gave the attacker the ability to input the amount arbitrarily.
 
@@ -40,18 +40,18 @@ static stateHash(_state: GuardConstState): ByteString {
     return hash160(inputOutpointAll)
 }
 ```
-•	Exploit Details: Refer to Appendix.
+- Exploit Details: Refer to Appendix.
 
 ## Impact Assessment
-•	Financial: Temporary supply inflation, with no lasting impact after the burn.
-•	User Funds: No user wallets or assets were lost.
-•	Platform Integrity: The core systems remained unaffected.
+- Financial: Temporary supply inflation, with no lasting impact after the burn.
+- User Funds: No user wallets or assets were lost.
+- Platform Integrity: The core systems remained unaffected.
 
 ## Actions Taken
-•	Paused trading and deployed hotfixes.
-•	Repurchased and burned 1.2 million $OPCAT tokens to maintain the maximum supply of 21 million tokens.
-•	Upgraded the CAT protocol smart contracts.
-•	Engaged in a full audit with security partners.
+- Paused trading and deployed hotfixes.
+- Repurchased and burned 1.2 million $OPCAT tokens to maintain the maximum supply of 21 million tokens.
+- Upgraded the CAT protocol smart contracts.
+- Engaged in a full audit with security partners.
 
 CAT Protocol remains committed to security, transparency, and strengthening the trust of our community.
 We express our gratitude to our community, particularly @SlowMist_Team, for their invaluable assistance.
