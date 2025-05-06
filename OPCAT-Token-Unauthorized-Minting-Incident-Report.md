@@ -2,7 +2,7 @@ On January 12, 2025, our community members reported a vulnerability affecting th
 
 We are committed to transparency and will share the full details of the incident, from detection to resolution, including the successful burning of all extra tokens. Together, we are building a stronger and safer future for CAT Protocol.
 
-## Event Summary:
+## Event Summary
 - Incident: Unauthorized minting of $OPCAT tokens.
 - Detection Date: January 12, 2025.
 - Resolution Date: April 28, 2025.
@@ -13,7 +13,7 @@ We are committed to transparency and will share the full details of the incident
     - A hotfix was implemented and deployed by exchanges and applications.
     - CAT Protocol contracts were upgraded to version 2 and underwent an audit.
 
-## Timeline:
+## Timeline
 - December 15, 2024: Unauthorized minting commenced.
 - January 12, 2025: The incident was detected, trading was paused, and an investigation was launched.
 - January 13, 2025: A partnership with SlowMist was initiated.
@@ -22,7 +22,7 @@ We are committed to transparency and will share the full details of the incident
 - January 26, 2025: 1.2 million $OPCAT tokens were burned, and the incident was resolved.
 - April 17, 2025: CAT Protocol version 2 source code was upgraded, and the audit by SlowMist was completed.
 
-## Root Cause Analysis:
+## Root Cause Analysis
 •	Vulnerability:
 The contract contained a bug that allowed unauthorized token creation when transferring CAT20 tokens.
 In essence, the `transferGuard` was susceptible to a `sliding window attack`. The guard state maintained an array of token amounts, which were verified against a hash value. However, the hash value was calculated by concatenating all the amount bytes, which gave the attacker the ability to input the amount arbitrarily.
@@ -42,12 +42,12 @@ static stateHash(_state: GuardConstState): ByteString {
 ```
 •	Exploit Details: Refer to Appendix.
 
-## Impact Assessment:
+## Impact Assessment
 •	Financial: Temporary supply inflation, with no lasting impact after the burn.
 •	User Funds: No user wallets or assets were lost.
 •	Platform Integrity: The core systems remained unaffected.
 
-## Actions Taken:
+## Actions Taken
 •	Paused trading and deployed hotfixes.
 •	Repurchased and burned 1.2 million $OPCAT tokens to maintain the maximum supply of 21 million tokens.
 •	Upgraded the CAT protocol smart contracts.
@@ -56,8 +56,8 @@ static stateHash(_state: GuardConstState): ByteString {
 CAT Protocol remains committed to security, transparency, and strengthening the trust of our community.
 We express our gratitude to our community, particularly @SlowMist_Team, for their invaluable assistance.
 
-## Appendix:
-### Minting transactions:
+## Appendix
+### Minting transactions
 ```
 ddf0735c6ecf2500ffced2b15175370c76107ddd0b7c7f466fd609be01d35f2f
 0a6d8c95e9c3ab79bb171c0a380ad1565e1ea8d8291684e539ccf18ba5036d45
@@ -83,7 +83,7 @@ e092d3d706ac190c0a05a238f9b09c35ad8e90606a75bffb2821d295ad7f3782
 ccef189321282cb2367457f173eeb6173709dfc2a3c4f5e0d8014f06f1ef4a72
 bfea6078b41be4abdf13502b6f0076d599d3d58f25c4264307098e4f23dde95e
 ```
-### Burn transactions:
+### Burn transactions
 https://fractal.unisat.io/explorer/tx/29c4d35f2b19df53dd74bf5f55a784a33f222528273e980c1223f08572f5d843 (1 OPCAT burned)
 
 https://fractal.unisat.io/explorer/tx/cb6586caa57ca6c33386ecc067a5f2fc8fb8b42a6b31259dd2890067fa4fdb76 (1,203,331.24 OPCAT burned)
