@@ -58,7 +58,7 @@ We express our gratitude to our community, particularly @SlowMist_Team, for thei
 
 ## Audits
 
-- SlowMist: [report](https://raw.githubusercontent.com/CATProtocol/cat-token-box/refs/heads/v2/audits/cat-token-box%20-%20SlowMist%20Audit%20Report.pdf)
+- SlowMist: [report](https://github.com/CATProtocol/cat-token-box/blob/v2/audits/cat-token-box%20-%20SlowMist%20Audit%20Report.pdf)
 
 ## Appendix
 ### Minting transactions
